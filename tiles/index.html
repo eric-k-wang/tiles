@@ -1,13 +1,13 @@
 <!doctype html>
 <meta charset="utf-8">
 <title>Aria tiles</title>
-<p>Local tile URL templates (relative to this site root):</p>
+<p>Local TMS templates (1× = 256px, 2× = 512px as <code>{y}@2x.png</code>):</p>
 <ul>
-  <li><code>./tiles/casino/{z}/{x}/{y}.png</code></li>
-  <li><code>./tiles/conference/{z}/{x}/{y}.png</code></li>
+  <li><code>./tiles/casino/{z}/{x}/{y}.png</code> and <code>./tiles/casino/{z}/{x}/{y@2x}.png</code></li>
+  <li><code>./tiles/conference/{z}/{x}/{y}.png</code> and <code>./tiles/conference/{z}/{x}/{y@2x}.png</code></li>
 </ul>
-<p>GitHub Pages (repo <code>tiles</code>) example:</p>
+<p>MapLibre / Studio style (tokens <code>{@2x}</code> or <code>{r}</code>):</p>
 <ul>
-  <li><code>https://eric-k-wang.github.io/tiles/tiles/casino/{z}/{x}/{y}.png</code></li>
-  <li><code>https://eric-k-wang.github.io/tiles/tiles/conference/{z}/{x}/{y}.png</code></li>
+  <li><code>https://eric-k-wang.github.io/tiles/tiles/casino/{z}/{x}/{y}{@2x}.png</code></li>
+  <li><code>https://eric-k-wang.github.io/tiles/tiles/conference/{z}/{x}/{y}{@2x}.png</code></li>
 </ul>
